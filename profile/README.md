@@ -1,58 +1,47 @@
 <div align="center">
 
-# PewPlay
+<a href="https://www.pewplay.com/"><img src="banner.png" alt="PewPlay – free browser games. No downloads. No sign-ups. Just play." width="100%"></a>
 
-### Giochi online gratis — gioca subito nel browser
-
-Nessun download, nessuna installazione. Solo giochi.
-
-[Gioca Ora](https://www.pewplay.com/) • [Template Gioco](https://github.com/pewplay/pewplay-game-template) • [Contatti](mailto:contact@pewplay.com)
-
----
+**[Play now](https://www.pewplay.com/)** · **[All categories](https://www.pewplay.com/categories/)** · **[Make a game](https://github.com/pewplay/pewplay-game-template)** · **[Contact](mailto:contact@pewplay.com)**
 
 </div>
 
-### 🎮 Cos'è PewPlay
+## About
 
-PewPlay è una piattaforma arcade open source che ospita giochi HTML5 giocabili direttamente nel browser. Ogni gioco è un repository GitHub separato all'interno di questa organizzazione, costruito automaticamente in un sito statico e deployato su Cloudflare Pages.
+PewPlay is an open-source arcade of free HTML5 games that run directly in the browser. There is nothing to install and no account to create: open a game and play, on desktop, tablet or phone.
 
-La piattaforma include ricerca istantanea, modalità chiara/scura, supporto PWA e SEO completa per ogni gioco.
+Every game lives in its own repository in this organization. The site is generated automatically from those repositories and published on Cloudflare Pages, so adding or updating a game is just a `git push`.
 
-### 🏗️ Come Funziona
+## How it works
 
-Il repository **[pewplay](https://github.com/pewplay/pewplay)** contiene il builder del sito. Scansiona questa organizzazione cercando i repo con il topic `web-game`, li clona, avvolge ognuno in una pagina con header e metadati SEO, e genera un sito statico completo.
+| Branch | Published to |
+|---|---|
+| `preview` | preview site, for checking changes before release |
+| `main` | [www.pewplay.com](https://www.pewplay.com/) |
 
-Vuoi aggiungere un gioco? Usa il **[template](https://github.com/pewplay/pewplay-game-template)** — basta un `index.html`, un `game.json` e una `preview.png`.
+1. The **[pewplay](https://github.com/pewplay/pewplay)** builder finds every repository in the organization that contains a `game.json`.
+2. It creates a page for each game with its description, controls, screenshots and FAQ, plus category pages, search, a sitemap and structured data for search engines.
+3. A push to a game or to the builder rebuilds the site: the `preview` branches update the preview site, and a merge into `main` updates the public site.
 
-### 📂 Repository
+## Add a game
 
-| Repo | Descrizione |
-|------|-------------|
-| **[pewplay](https://github.com/pewplay/pewplay)** | Builder del sito statico — genera l'intera piattaforma |
-| **[pewplay-game-template](https://github.com/pewplay/pewplay-game-template)** | Template di partenza per creare nuovi giochi |
-| *repo dei giochi* | Ogni gioco ha il suo repo, con il topic `web-game` |
+1. Create a repository from **[pewplay-game-template](https://github.com/pewplay/pewplay-game-template)**. The repository name becomes the address: `space-invaders` → `pewplay.com/space-invaders/`.
+2. Work on the `preview` branch: build the game with plain HTML, CSS and JavaScript, and fill in `game.json`, `preview.png`, `cover.png` and `screenshots/`.
+3. Push `preview` and check the game on the preview site.
+4. Merge `preview` into `main` to publish it.
 
----
+The full guide is in [CONTRIBUTING.md](https://github.com/pewplay/.github/blob/main/CONTRIBUTING.md) and in the template's README.
 
-### 🌐 Anteprima Live
+## Repositories
 
-<div align="center">
-  <a href="https://www.pewplay.com/">
-    <img src="https://s0.wp.com/mshots/v1/https://www.pewplay.com?v=3" alt="Anteprima Live di PewPlay" width="100%" style="border-radius: 10px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);">
-  </a>
-</div>
+| Repository | Description |
+|---|---|
+| **[pewplay](https://github.com/pewplay/pewplay)** | Site builder and deployment |
+| **[pewplay-game-template](https://github.com/pewplay/pewplay-game-template)** | Starting point for new games, with every `game.json` field documented |
+| Game repositories | One per game, each playable on its own and on PewPlay |
 
----
+## Contact
 
-### 📫 Contatti
-
-- **Sito Web:** [www.pewplay.com](https://www.pewplay.com/)
-- **Email:** contact@pewplay.com
-
-<br>
-
-<div align="center">
-
-*Gaming open source — costruito con HTML, CSS, JS e nient'altro.*
-
-</div>
+- Website: [www.pewplay.com](https://www.pewplay.com/)
+- Email: [contact@pewplay.com](mailto:contact@pewplay.com)
+- Found a bug in a game? Open an issue in that game's repository.

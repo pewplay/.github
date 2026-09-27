@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Play on PewPlay
+    url: https://www.pewplay.com/
+    about: All the games, free in your browser.
+  - name: Contact
+    url: mailto:contact@pewplay.com
+    about: Questions, partnerships and security reports.
