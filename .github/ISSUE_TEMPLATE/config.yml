@@ -1,8 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Play on PewPlay
-    url: https://www.pewplay.com/
-    about: All the games, free in your browser.
-  - name: Contact
+  - name: Report a problem
+    url: https://www.pewplay.com/contact/
+    about: A game or a page does not work? Send a report from the site, no account needed.
+  - name: Ideas, questions and partnerships
     url: mailto:contact@pewplay.com
-    about: Questions, partnerships and security reports.
+    about: Suggest a game or an improvement, or ask us anything.
+  - name: Put a game on your website
+    url: https://github.com/pewplay#put-a-game-on-your-website
+    about: Copy the code and add any PewPlay game to your page.

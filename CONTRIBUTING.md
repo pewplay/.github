@@ -1,35 +1,24 @@
-# Contributing to PewPlay
+# How to help PewPlay
 
-Thanks for helping make PewPlay better. This guide applies to every repository in the organization that does not have its own `CONTRIBUTING.md`.
+PewPlay is developed privately, so the repositories of the site and of the games are not open to outside code. There are still many ways to help, and none of them needs a GitHub account.
 
-## Reporting a problem
+## Play and share
 
-Open an issue in the repository of the game (or of the site builder, [pewplay](https://github.com/pewplay/pewplay)) and include:
+Playing the games on [www.pewplay.com](https://www.pewplay.com/) and sharing them is the most useful thing you can do. Every game page has a **Share** button.
 
-- the page address, for example `https://www.pewplay.com/sudoku/`;
-- your device and browser, for example "iPhone 15, Safari" or "Windows, Chrome";
-- what you did, what you expected and what happened instead;
-- a screenshot, if it helps.
+## Put a game on your website
 
-## Adding a game
+Teachers, bloggers and site owners can add any PewPlay game to a page with a few lines of code. The guide is in [Put a game on your website](https://github.com/pewplay#put-a-game-on-your-website). Keep the link to the game page visible: it helps other people find us.
 
-1. Create a repository from [pewplay-game-template](https://github.com/pewplay/pewplay-game-template). The repository name becomes the game's address.
-2. Create the `preview` branch and work there.
-3. Build the game and fill in `game.json`, `preview.png`, `cover.png` and `screenshots/`, following the template README.
-4. Push `preview`: the game appears on the preview site. The direct link is in the summary of the repository's *PewPlay* action.
-5. When it is ready, remove `"draft": true` from `game.json` and merge `preview` into `main`.
+## Report a problem
 
-## Requirements for games
+- **In a game:** open the game page and press **Report a problem**.
+- **On the site:** use the form on the [Contact page](https://www.pewplay.com/contact/).
 
-- Static files only: HTML, CSS, JavaScript, images, audio, fonts, WebGL or WebAssembly. No server code or databases.
-- Commit the final, built files: PewPlay does not run `npm install` or build steps.
-- Use relative paths (`src="game.js"`, not `src="/game.js"`): the game is served from `/<repository>/play/`.
-- The game must work on desktop, tablet and phone, with keyboard, mouse and touch.
-- All visible text in English.
-- Prefix `localStorage` keys with the game name (`"my-game:best"`), because all games share the same domain.
-- No trackers, ads or third-party social scripts inside the game.
-- Individual files under 25 MB (Cloudflare Pages limit).
+Tell us what you did, what you expected and what happened instead. The game, its version, your browser and your screen size are added automatically.
 
-## Changing the site
+For security problems, follow [SECURITY.md](SECURITY.md).
 
-The site lives in [pewplay](https://github.com/pewplay/pewplay). Open a pull request against its `preview` branch; after review it is merged into `main`.
+## Suggest an idea
+
+Would you like a new game, a level, a mode or a small improvement? Write to [contact@pewplay.com](mailto:contact@pewplay.com). Please send ideas in your own words, not code or artwork.
