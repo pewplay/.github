@@ -23,23 +23,21 @@ You can add any PewPlay game to your site for free. The game stays up to date by
 3. Paste it into the HTML of your page.
 
 ```html
-<iframe src="https://www.pewplay.com/snake/play/"
+<iframe src="https://www.pewplay.com/snake/embed/"
   title="Snake by PewPlay" loading="lazy"
   allow="fullscreen; autoplay; gamepad" allowfullscreen
-  style="width:100%;aspect-ratio:16/9;border:0"></iframe>
-<p><a href="https://www.pewplay.com/snake/">Snake by PewPlay</a></p>
+  style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>
 ```
 
-- **Keep the link under the game.** It is the only thing we ask, and it helps other people find PewPlay.
+- **Use the code as it is.** The small PewPlay bar at the bottom of the game helps other people find us. Do not add the `sandbox` attribute to the iframe: the game will not start.
 - **On phones, or for vertical games,** use `aspect-ratio:9/16` for a taller frame.
-- **In WordPress** and other site builders, paste the code into a *Custom HTML* block. Some plans do not allow iframes: in that case, link to the game page.
+- **In WordPress** and other site builders, paste the code into a *Custom HTML* block. Some of them do not allow iframes, or put them in a protected frame where the game cannot start: in that case, link to the game page.
 
 ## Help PewPlay
 
 - **Play and share:** send a game to a friend with the **Share** button on its page.
 - **Embed a game** on your blog, school page or website.
-- **Report a problem** with the button on the game page, or from the [Contact page](https://www.pewplay.com/contact/).
-- **Suggest an idea** by writing to [contact@pewplay.com](mailto:contact@pewplay.com).
+- **Report a problem or suggest an idea** with the **Feedback** button on the game page, or from the [Contact page](https://www.pewplay.com/contact/).
 
 More details in [How to help PewPlay](https://github.com/pewplay/.github/blob/main/CONTRIBUTING.md).
 
