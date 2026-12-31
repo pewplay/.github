@@ -12,6 +12,8 @@ PewPlay is a collection of free games that run directly in the browser. There is
 
 You will find puzzle, card, board, arcade, sports and word games, and many of them can be played with a friend on the same device or online.
 
+Every game is made by PewPlay, an independent project created, developed and run by Alessandro Masone in Italy.
+
 ## Put a game on your website
 
 You can add any PewPlay game to your site for free. The game stays up to date by itself and you have nothing to host.
